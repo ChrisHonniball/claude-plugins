@@ -7,7 +7,7 @@ description: "Use whenever Claude needs to ask Chris one or more questions in ch
 
 Ask questions in an interactive widget instead of writing them into the reply. Chris picks options, adds notes, and sends every answer back with one button. Questions he hasn't answered yet carry over to the next round with the same letters, so he never has to scroll back.
 
-This plugin is being tested. Until Chris says it's done, his must-follow question rules (plain text, 🛑 format) still apply everywhere this skill isn't explicitly in use.
+This is Chris's standard way of being asked questions (his must-follow rules 3 and 4). The plain text 🛑 format is only the fallback where there is no widget.
 
 ## 1. Decide what to ask
 
@@ -64,7 +64,7 @@ A picked option fills with the accent color, set as an inline `!important` style
 
 When Chris picks an option on a single-pick question, the card folds a moment later into one line showing his answer. Clicking a folded card opens it again. Carried-over questions show a "Still open" tag.
 
-Counters across the top show Answered, Talk it through and Open. "Send answers to Claude" posts the answers into the chat with sendPrompt in a fixed format. Sending with nothing answered shows an error. After sending, the button changes to "Send again" so a changed answer can be resent.
+Counters at the bottom, just above the send button, show Answered, Talk it through and Open. They sit at the bottom because that is where Chris finishes and looks before sending (owner decided). "Send answers to Claude" posts the answers into the chat with sendPrompt in a fixed format. Sending with nothing answered shows an error. After sending, the button changes to "Send again" so a changed answer can be resent.
 
 ### Widget template
 
@@ -92,12 +92,12 @@ Counters across the top show Answered, Talk it through and Open. "Send answers t
 </style>
 <h2 class="sr-only">Questions from Claude: each lettered question has numbered options, Other, Talk it through and a note box, with one button to send every answer back.</h2>
 <div style="padding:0.5rem 0">
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-bottom:12px">
+<div id="list"></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:12px">
 <div class="st"><b id="ca" style="color:var(--text-success)">0</b>Answered</div>
 <div class="st"><b id="ct" style="color:var(--text-warning)">0</b>Talk it through</div>
 <div class="st"><b id="cn">0</b>Open</div>
 </div>
-<div id="list"></div>
 <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
 <button id="send">Send answers to Claude ↗</button>
 <span id="msg" style="font-size:13px"></span>

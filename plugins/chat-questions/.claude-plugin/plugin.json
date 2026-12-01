@@ -1,6 +1,6 @@
 {
   "name": "chat-questions",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Claude asks its questions in an interactive widget: pick options, add notes, and send all answers back at once. Open questions carry over automatically.",
   "author": {
     "name": "Chris Honniball"
