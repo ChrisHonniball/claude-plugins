@@ -1,0 +1,11 @@
+{
+  "name": "testing-checklist",
+  "version": "1.0.0",
+  "description": "Say \"let's test this\" to get an interactive pass/fail checklist for any change or PR, and \"let's keep testing\" to carry progress into the next round.",
+  "author": {
+    "name": "Chris Honniball"
+  },
+  "homepage": "https://github.com/ChrisHonniball/claude-plugins",
+  "repository": "https://github.com/ChrisHonniball/claude-plugins",
+  "keywords": ["testing", "qa", "checklist", "pull-request"]
+}

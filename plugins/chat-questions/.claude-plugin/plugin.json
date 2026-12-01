@@ -1,0 +1,11 @@
+{
+  "name": "chat-questions",
+  "version": "0.1.0",
+  "description": "Claude asks its questions in an interactive widget: pick options, add notes, and send all answers back at once. Open questions carry over automatically.",
+  "author": {
+    "name": "Chris Honniball"
+  },
+  "homepage": "https://github.com/ChrisHonniball/claude-plugins",
+  "repository": "https://github.com/ChrisHonniball/claude-plugins",
+  "keywords": ["questions", "chat", "widget", "decisions"]
+}
