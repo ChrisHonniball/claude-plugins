@@ -1,7 +1,16 @@
 # chat-questions
 
-Claude asks its questions in an interactive widget instead of writing them into the reply. Each question has clickable options and a note box, one button sends every answer back at once, and questions left open carry over the next time Claude asks.
+Claude asks its questions in an interactive widget instead of writing them into the reply.
 
-Status: v0.1.0, not written yet. The skill will live in `skills/chat-questions/SKILL.md`.
+- Each question has a letter, numbered options as buttons, and a "Recommended" tag on Claude's pick.
+- Other opens a box for your own answer, Talk it through flags a question you want to discuss first, and Add a note goes with a picked option.
+- Answered questions fold into one line; click to reopen.
+- "Send answers to Claude" posts every answer back at once, like `A2`, `B1, 3 (note: ...)`, `C: OPEN`.
+- Questions you haven't answered come back in the next round with the same letters, tagged "Still open".
+- In a terminal, where there's no widget, Claude falls back to plain text questions.
+
+## Skills
+
+- `chat-questions`: used whenever Claude needs to ask you questions in chat.
 
 Install instructions are in the [repository README](https://github.com/ChrisHonniball/claude-plugins#readme).
