@@ -5,7 +5,7 @@ This repo holds all of Chris's Claude plugins in one place. It is also a plugin 
 ## The plugins
 
 - **testing-checklist** (v1.0.0): say "let's test this" to get an interactive, nested pass/fail checklist for any change or PR, and "let's keep testing" to carry progress into the next round. See [plugins/testing-checklist](plugins/testing-checklist).
-- **chat-questions** (v1.0.0): Claude asks its questions in an interactive widget. Each question has numbered options, Other, Talk it through and a note box, one button sends every answer back, and open questions carry over. See [plugins/chat-questions](plugins/chat-questions).
+- **chat-questions** (v1.0.1): Claude asks its questions in an interactive widget. Each question has numbered options, Other, Talk it through and a note box, one button sends every answer back, and open questions carry over. See [plugins/chat-questions](plugins/chat-questions).
 
 ## What's in this repo
 
@@ -87,6 +87,10 @@ The testing-checklist (and soon chat-questions) draws its widget from an HTML an
 - 2026-12-01: this repo became the single marketplace. testing-checklist moved in from `ChrisHonniball/claude-plugin-testing-checklist` (its history stays there, archived), and chat-questions moved in from `ChrisHonniball/claude-plugin-chat-questions`.
 
 ## Changelog
+
+### chat-questions v1.0.1
+
+In threaded projects, a thread asks its questions in its own widget and the coordinator forwards only a short note with the letters and a link to the thread.
 
 ### chat-questions v1.0.0
 

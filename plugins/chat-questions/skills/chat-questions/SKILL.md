@@ -170,6 +170,10 @@ upd();
 
 The Visualizer forbids comments inside widget code, so keep explanations in this file and out of the template. The `esc` helper keeps characters like `<` in a question or option from breaking the layout.
 
+### In threaded projects
+
+In a threaded Claude project, a thread asks its questions in its own widget, in the thread. The coordinator doesn't copy the questions into the project chat: thread messages reach it as text, so the widget wouldn't come through. Instead, the coordinator forwards a short note that the thread has questions waiting, with the thread's name, the question letters and a link to the thread, for example "Thread 'Scorecard PR' has 2 questions waiting: A, B" plus the link. Chris answers in the thread (owner decided).
+
 ## 5. Handle the answers
 
 Answers come back as:
