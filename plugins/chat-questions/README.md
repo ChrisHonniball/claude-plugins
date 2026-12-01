@@ -1,5 +1,7 @@
 # chat-questions
 
+**Shelved (2026-12-01).** Not listed in the marketplace and not in use. An inline widget resets to unanswered whenever the chat redraws (new messages, scrolling, reloads), so answers could be lost or sent twice. Kept here in case the chat ever keeps widget state.
+
 Claude asks its questions in an interactive widget instead of writing them into the reply.
 
 - Each question has a letter, numbered options as buttons, and a "Recommended" tag on Claude's pick.
