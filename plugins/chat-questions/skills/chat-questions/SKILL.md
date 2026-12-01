@@ -41,7 +41,7 @@ Writing rules:
 
 ## 4. Show the widget
 
-**In chat, when the Visualizer (show_widget) is available:** write the rest of your reply first (findings, what you did). End the text with one short line naming the questions, for example "3 questions in the widget below: A, B, C". Then call show_widget with the template below, replacing only the `qs` array. Keep the rest of the template the same so every round looks and reports the same way. Don't repeat the questions as text.
+**In chat, when the Visualizer (show_widget) is available:** write the rest of your reply first (findings, what you did), then call show_widget with the template below, replacing only the `qs` array. Don't add a line introducing the widget and don't repeat the questions as text: the widget is the only place the questions appear (owner decided). Keep the rest of the template the same so every round looks and reports the same way.
 
 **Where there is no widget tool (for example Claude Code in a terminal):** ask in Chris's text format:
 
